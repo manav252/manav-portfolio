@@ -317,6 +317,14 @@ h1 em {
   border-left: 1px solid var(--line);
 }
 
+/* Label (dt) comes first in the markup, as <dl> requires, but shows under the value. */
+.stats > div,
+.metrics > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
 .stats dd {
   font-family: var(--serif);
   font-size: clamp(30px, 4vw, 44px);
