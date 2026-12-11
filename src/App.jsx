@@ -98,8 +98,8 @@ function Metrics({ items }) {
     <dl className="metrics">
       {items.map((m) => (
         <div key={m.label}>
-          <dd>{m.value}</dd>
           <dt>{m.label}</dt>
+          <dd>{m.value}</dd>
         </div>
       ))}
     </dl>
@@ -237,8 +237,8 @@ export default function App() {
             <dl className="stats">
               {stats.map((s) => (
                 <div key={s.label}>
-                  <dd>{s.value}</dd>
                   <dt>{s.label}</dt>
+                  <dd>{s.value}</dd>
                 </div>
               ))}
             </dl>
