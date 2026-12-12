@@ -183,7 +183,12 @@ export default function App() {
         </a>
         <nav aria-label="Sections">
           {sections.map(({ id, label }) => (
-            <a key={id} href={`#${id}`} className={active === id ? 'active' : undefined}>
+            <a
+              key={id}
+              href={`#${id}`}
+              className={active === id ? 'active' : undefined}
+              aria-current={active === id ? 'location' : undefined}
+            >
               {label}
             </a>
           ))}
