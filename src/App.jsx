@@ -177,13 +177,21 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <motion.div className="progress" style={{ scaleX: progress }} />
 
+      <a className="skip-link" href="#top">
+        Skip to content
+      </a>
       <header className="nav">
         <a href="#top" className="brand" aria-label="Back to top">
           MD<span>.</span>
         </a>
         <nav aria-label="Sections">
           {sections.map(({ id, label }) => (
-            <a key={id} href={`#${id}`} className={active === id ? 'active' : undefined}>
+            <a
+              key={id}
+              href={`#${id}`}
+              className={active === id ? 'active' : undefined}
+              aria-current={active === id ? 'location' : undefined}
+            >
               {label}
             </a>
           ))}
@@ -198,7 +206,7 @@ export default function App() {
         </button>
       </header>
 
-      <main id="top">
+      <main id="top" tabIndex={-1}>
         <section className="hero">
           <Reveal>
             <p className="status">

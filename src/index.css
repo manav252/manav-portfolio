@@ -81,6 +81,23 @@ a {
   border-radius: 4px;
 }
 
+/* Hidden until focused with the keyboard: lets keyboard users jump past the nav. */
+.skip-link {
+  position: absolute;
+  left: var(--gutter);
+  top: -100px;
+  z-index: 30;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
 ::selection {
   background: var(--accent);
   color: var(--accent-ink);
